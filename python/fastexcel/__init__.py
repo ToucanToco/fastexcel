@@ -769,6 +769,9 @@ __all__ = (
     # Python types
     "DType",
     "DTypeMap",
+    # Column naming defaults
+    "DEFAULT_DUPLICATE_COLUMN_SEPARATOR",
+    "DEFAULT_UNNAMED_COLUMN_PREFIX",
     # Excel reader
     "ExcelReader",
     # Excel sheet

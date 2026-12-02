@@ -16,9 +16,10 @@ pub use data::{FastExcelColumn, FastExcelSeries};
 use error::ErrorContext;
 pub use error::{FastExcelError, FastExcelErrorKind, FastExcelResult};
 pub use types::{
-    ColumnInfo, ColumnNameFrom, DType, DTypeCoercion, DTypeFrom, DTypes, DefinedName, ExcelReader,
-    ExcelSheet, ExcelTable, IdxOrName, LoadSheetOrTableOptions, PropertyDate, SelectedColumns,
-    SheetVisible, SkipRows, WorkbookProperties,
+    ColumnInfo, ColumnNameFrom, DEFAULT_DUPLICATE_COLUMN_SEPARATOR, DEFAULT_UNNAMED_COLUMN_PREFIX,
+    DType, DTypeCoercion, DTypeFrom, DTypes, DefinedName, ExcelReader, ExcelSheet, ExcelTable,
+    IdxOrName, LoadSheetOrTableOptions, PropertyDate, SelectedColumns, SheetVisible, SkipRows,
+    WorkbookProperties,
 };
 
 /// Reads an excel file and returns an object allowing to access its sheets, tables, and a bit of metadata.

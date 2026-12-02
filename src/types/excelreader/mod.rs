@@ -270,8 +270,10 @@ pub struct LoadSheetOrTableOptions {
     pub unnamed_column_prefix: String,
 }
 
-pub(crate) const DEFAULT_DUPLICATE_COLUMN_SEPARATOR: &str = "_";
-pub(crate) const DEFAULT_UNNAMED_COLUMN_PREFIX: &str = "__UNNAMED__";
+/// Default value of [`LoadSheetOrTableOptions::duplicate_column_separator`].
+pub const DEFAULT_DUPLICATE_COLUMN_SEPARATOR: &str = "_";
+/// Default value of [`LoadSheetOrTableOptions::unnamed_column_prefix`].
+pub const DEFAULT_UNNAMED_COLUMN_PREFIX: &str = "__UNNAMED__";
 
 impl LoadSheetOrTableOptions {
     /// Returns a `calamine::HeaderRow`, indicating the first row of the range to be read. For us,
