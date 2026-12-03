@@ -235,22 +235,22 @@
                     <a class="class" href="#ColumnInfo">ColumnInfo</a>
                             <ul class="memberlist">
                         <li>
-                                <a class="variable" href="#ColumnInfo.dtype">dtype</a>
-                        </li>
-                        <li>
                                 <a class="variable" href="#ColumnInfo.column_name_from">column_name_from</a>
-                        </li>
-                        <li>
-                                <a class="variable" href="#ColumnInfo.name">name</a>
-                        </li>
-                        <li>
-                                <a class="variable" href="#ColumnInfo.absolute_index">absolute_index</a>
                         </li>
                         <li>
                                 <a class="variable" href="#ColumnInfo.dtype_from">dtype_from</a>
                         </li>
                         <li>
                                 <a class="variable" href="#ColumnInfo.index">index</a>
+                        </li>
+                        <li>
+                                <a class="variable" href="#ColumnInfo.dtype">dtype</a>
+                        </li>
+                        <li>
+                                <a class="variable" href="#ColumnInfo.absolute_index">absolute_index</a>
+                        </li>
+                        <li>
+                                <a class="variable" href="#ColumnInfo.name">name</a>
                         </li>
                 </ul>
 
@@ -271,58 +271,58 @@
                     <a class="class" href="#WorkbookProperties">WorkbookProperties</a>
                             <ul class="memberlist">
                         <li>
-                                <a class="variable" href="#WorkbookProperties.keywords">keywords</a>
-                        </li>
-                        <li>
-                                <a class="variable" href="#WorkbookProperties.custom_properties">custom_properties</a>
-                        </li>
-                        <li>
-                                <a class="variable" href="#WorkbookProperties.manager">manager</a>
-                        </li>
-                        <li>
                                 <a class="variable" href="#WorkbookProperties.template">template</a>
-                        </li>
-                        <li>
-                                <a class="variable" href="#WorkbookProperties.last_modified_by">last_modified_by</a>
-                        </li>
-                        <li>
-                                <a class="variable" href="#WorkbookProperties.app_version">app_version</a>
-                        </li>
-                        <li>
-                                <a class="variable" href="#WorkbookProperties.version">version</a>
                         </li>
                         <li>
                                 <a class="variable" href="#WorkbookProperties.content_status">content_status</a>
                         </li>
                         <li>
-                                <a class="variable" href="#WorkbookProperties.company">company</a>
-                        </li>
-                        <li>
-                                <a class="variable" href="#WorkbookProperties.creator">creator</a>
-                        </li>
-                        <li>
-                                <a class="variable" href="#WorkbookProperties.created">created</a>
-                        </li>
-                        <li>
-                                <a class="variable" href="#WorkbookProperties.modified">modified</a>
-                        </li>
-                        <li>
                                 <a class="variable" href="#WorkbookProperties.description">description</a>
-                        </li>
-                        <li>
-                                <a class="variable" href="#WorkbookProperties.title">title</a>
-                        </li>
-                        <li>
-                                <a class="variable" href="#WorkbookProperties.subject">subject</a>
                         </li>
                         <li>
                                 <a class="variable" href="#WorkbookProperties.category">category</a>
                         </li>
                         <li>
+                                <a class="variable" href="#WorkbookProperties.manager">manager</a>
+                        </li>
+                        <li>
+                                <a class="variable" href="#WorkbookProperties.app_version">app_version</a>
+                        </li>
+                        <li>
+                                <a class="variable" href="#WorkbookProperties.created">created</a>
+                        </li>
+                        <li>
+                                <a class="variable" href="#WorkbookProperties.creator">creator</a>
+                        </li>
+                        <li>
                                 <a class="variable" href="#WorkbookProperties.application">application</a>
                         </li>
                         <li>
+                                <a class="variable" href="#WorkbookProperties.company">company</a>
+                        </li>
+                        <li>
+                                <a class="variable" href="#WorkbookProperties.modified">modified</a>
+                        </li>
+                        <li>
+                                <a class="variable" href="#WorkbookProperties.title">title</a>
+                        </li>
+                        <li>
+                                <a class="variable" href="#WorkbookProperties.keywords">keywords</a>
+                        </li>
+                        <li>
                                 <a class="variable" href="#WorkbookProperties.revision">revision</a>
+                        </li>
+                        <li>
+                                <a class="variable" href="#WorkbookProperties.version">version</a>
+                        </li>
+                        <li>
+                                <a class="variable" href="#WorkbookProperties.last_modified_by">last_modified_by</a>
+                        </li>
+                        <li>
+                                <a class="variable" href="#WorkbookProperties.subject">subject</a>
+                        </li>
+                        <li>
+                                <a class="variable" href="#WorkbookProperties.custom_properties">custom_properties</a>
                         </li>
                 </ul>
 
@@ -337,10 +337,10 @@
                                 <a class="variable" href="#CellError.detail">detail</a>
                         </li>
                         <li>
-                                <a class="variable" href="#CellError.position">position</a>
+                                <a class="variable" href="#CellError.offset_position">offset_position</a>
                         </li>
                         <li>
-                                <a class="variable" href="#CellError.offset_position">offset_position</a>
+                                <a class="variable" href="#CellError.position">position</a>
                         </li>
                 </ul>
 
@@ -3444,19 +3444,6 @@ Requires the <code>polars</code> extra to be installed.</p>
 </div>
 
 
-                            <div id="ColumnInfo.dtype" class="classattr">
-                                <div class="attr variable">
-            <span class="name">dtype</span>
-
-        
-    </div>
-    <a class="headerlink" href="#ColumnInfo.dtype"></a>
-    
-            <div class="docstring"><p><code><a href="#DType">fastexcel.DType</a></code>. The dtype of the column</p>
-</div>
-
-
-                            </div>
                             <div id="ColumnInfo.column_name_from" class="classattr">
                                 <div class="attr variable">
             <span class="name">column_name_from</span>
@@ -3475,33 +3462,6 @@ Requires the <code>polars</code> extra to be installed.</p>
 <li><code>"generated"</code>: The column name was generated from the column index, either because
 <code>header_row</code> was <code>None</code>, or because it could not be looked up</li>
 </ul>
-</div>
-
-
-                            </div>
-                            <div id="ColumnInfo.name" class="classattr">
-                                <div class="attr variable">
-            <span class="name">name</span>
-
-        
-    </div>
-    <a class="headerlink" href="#ColumnInfo.name"></a>
-    
-            <div class="docstring"><p><code>str</code>. The name of the column, after renaming. See "Column naming" in
-<code><a href="#ExcelReader.load_sheet">ExcelReader.load_sheet</a></code>.</p>
-</div>
-
-
-                            </div>
-                            <div id="ColumnInfo.absolute_index" class="classattr">
-                                <div class="attr variable">
-            <span class="name">absolute_index</span>
-
-        
-    </div>
-    <a class="headerlink" href="#ColumnInfo.absolute_index"></a>
-    
-            <div class="docstring"><p><code>int</code>. The absolute index of the column</p>
 </div>
 
 
@@ -3536,6 +3496,46 @@ Requires the <code>polars</code> extra to be installed.</p>
     <a class="headerlink" href="#ColumnInfo.index"></a>
     
             <div class="docstring"><p><code>int</code>. The index of the column</p>
+</div>
+
+
+                            </div>
+                            <div id="ColumnInfo.dtype" class="classattr">
+                                <div class="attr variable">
+            <span class="name">dtype</span>
+
+        
+    </div>
+    <a class="headerlink" href="#ColumnInfo.dtype"></a>
+    
+            <div class="docstring"><p><code><a href="#DType">fastexcel.DType</a></code>. The dtype of the column</p>
+</div>
+
+
+                            </div>
+                            <div id="ColumnInfo.absolute_index" class="classattr">
+                                <div class="attr variable">
+            <span class="name">absolute_index</span>
+
+        
+    </div>
+    <a class="headerlink" href="#ColumnInfo.absolute_index"></a>
+    
+            <div class="docstring"><p><code>int</code>. The absolute index of the column</p>
+</div>
+
+
+                            </div>
+                            <div id="ColumnInfo.name" class="classattr">
+                                <div class="attr variable">
+            <span class="name">name</span>
+
+        
+    </div>
+    <a class="headerlink" href="#ColumnInfo.name"></a>
+    
+            <div class="docstring"><p><code>str</code>. The name of the column, after renaming. See "Column naming" in
+<code><a href="#ExcelReader.load_sheet">ExcelReader.load_sheet</a></code>.</p>
 </div>
 
 
@@ -3590,41 +3590,6 @@ Requires the <code>polars</code> extra to be installed.</p>
 </div>
 
 
-                            <div id="WorkbookProperties.keywords" class="classattr">
-                                <div class="attr variable">
-            <span class="name">keywords</span>
-
-        
-    </div>
-    <a class="headerlink" href="#WorkbookProperties.keywords"></a>
-    
-    
-
-                            </div>
-                            <div id="WorkbookProperties.custom_properties" class="classattr">
-                                <div class="attr variable">
-            <span class="name">custom_properties</span>
-
-        
-    </div>
-    <a class="headerlink" href="#WorkbookProperties.custom_properties"></a>
-    
-            <div class="docstring"><p>Custom properties, with their values as the text stored in the file.</p>
-</div>
-
-
-                            </div>
-                            <div id="WorkbookProperties.manager" class="classattr">
-                                <div class="attr variable">
-            <span class="name">manager</span>
-
-        
-    </div>
-    <a class="headerlink" href="#WorkbookProperties.manager"></a>
-    
-    
-
-                            </div>
                             <div id="WorkbookProperties.template" class="classattr">
                                 <div class="attr variable">
             <span class="name">template</span>
@@ -3632,39 +3597,6 @@ Requires the <code>polars</code> extra to be installed.</p>
         
     </div>
     <a class="headerlink" href="#WorkbookProperties.template"></a>
-    
-    
-
-                            </div>
-                            <div id="WorkbookProperties.last_modified_by" class="classattr">
-                                <div class="attr variable">
-            <span class="name">last_modified_by</span>
-
-        
-    </div>
-    <a class="headerlink" href="#WorkbookProperties.last_modified_by"></a>
-    
-    
-
-                            </div>
-                            <div id="WorkbookProperties.app_version" class="classattr">
-                                <div class="attr variable">
-            <span class="name">app_version</span>
-
-        
-    </div>
-    <a class="headerlink" href="#WorkbookProperties.app_version"></a>
-    
-    
-
-                            </div>
-                            <div id="WorkbookProperties.version" class="classattr">
-                                <div class="attr variable">
-            <span class="name">version</span>
-
-        
-    </div>
-    <a class="headerlink" href="#WorkbookProperties.version"></a>
     
     
 
@@ -3680,50 +3612,6 @@ Requires the <code>polars</code> extra to be installed.</p>
     
 
                             </div>
-                            <div id="WorkbookProperties.company" class="classattr">
-                                <div class="attr variable">
-            <span class="name">company</span>
-
-        
-    </div>
-    <a class="headerlink" href="#WorkbookProperties.company"></a>
-    
-    
-
-                            </div>
-                            <div id="WorkbookProperties.creator" class="classattr">
-                                <div class="attr variable">
-            <span class="name">creator</span>
-
-        
-    </div>
-    <a class="headerlink" href="#WorkbookProperties.creator"></a>
-    
-    
-
-                            </div>
-                            <div id="WorkbookProperties.created" class="classattr">
-                                <div class="attr variable">
-            <span class="name">created</span>
-
-        
-    </div>
-    <a class="headerlink" href="#WorkbookProperties.created"></a>
-    
-    
-
-                            </div>
-                            <div id="WorkbookProperties.modified" class="classattr">
-                                <div class="attr variable">
-            <span class="name">modified</span>
-
-        
-    </div>
-    <a class="headerlink" href="#WorkbookProperties.modified"></a>
-    
-    
-
-                            </div>
                             <div id="WorkbookProperties.description" class="classattr">
                                 <div class="attr variable">
             <span class="name">description</span>
@@ -3731,28 +3619,6 @@ Requires the <code>polars</code> extra to be installed.</p>
         
     </div>
     <a class="headerlink" href="#WorkbookProperties.description"></a>
-    
-    
-
-                            </div>
-                            <div id="WorkbookProperties.title" class="classattr">
-                                <div class="attr variable">
-            <span class="name">title</span>
-
-        
-    </div>
-    <a class="headerlink" href="#WorkbookProperties.title"></a>
-    
-    
-
-                            </div>
-                            <div id="WorkbookProperties.subject" class="classattr">
-                                <div class="attr variable">
-            <span class="name">subject</span>
-
-        
-    </div>
-    <a class="headerlink" href="#WorkbookProperties.subject"></a>
     
     
 
@@ -3768,6 +3634,50 @@ Requires the <code>polars</code> extra to be installed.</p>
     
 
                             </div>
+                            <div id="WorkbookProperties.manager" class="classattr">
+                                <div class="attr variable">
+            <span class="name">manager</span>
+
+        
+    </div>
+    <a class="headerlink" href="#WorkbookProperties.manager"></a>
+    
+    
+
+                            </div>
+                            <div id="WorkbookProperties.app_version" class="classattr">
+                                <div class="attr variable">
+            <span class="name">app_version</span>
+
+        
+    </div>
+    <a class="headerlink" href="#WorkbookProperties.app_version"></a>
+    
+    
+
+                            </div>
+                            <div id="WorkbookProperties.created" class="classattr">
+                                <div class="attr variable">
+            <span class="name">created</span>
+
+        
+    </div>
+    <a class="headerlink" href="#WorkbookProperties.created"></a>
+    
+    
+
+                            </div>
+                            <div id="WorkbookProperties.creator" class="classattr">
+                                <div class="attr variable">
+            <span class="name">creator</span>
+
+        
+    </div>
+    <a class="headerlink" href="#WorkbookProperties.creator"></a>
+    
+    
+
+                            </div>
                             <div id="WorkbookProperties.application" class="classattr">
                                 <div class="attr variable">
             <span class="name">application</span>
@@ -3775,6 +3685,50 @@ Requires the <code>polars</code> extra to be installed.</p>
         
     </div>
     <a class="headerlink" href="#WorkbookProperties.application"></a>
+    
+    
+
+                            </div>
+                            <div id="WorkbookProperties.company" class="classattr">
+                                <div class="attr variable">
+            <span class="name">company</span>
+
+        
+    </div>
+    <a class="headerlink" href="#WorkbookProperties.company"></a>
+    
+    
+
+                            </div>
+                            <div id="WorkbookProperties.modified" class="classattr">
+                                <div class="attr variable">
+            <span class="name">modified</span>
+
+        
+    </div>
+    <a class="headerlink" href="#WorkbookProperties.modified"></a>
+    
+    
+
+                            </div>
+                            <div id="WorkbookProperties.title" class="classattr">
+                                <div class="attr variable">
+            <span class="name">title</span>
+
+        
+    </div>
+    <a class="headerlink" href="#WorkbookProperties.title"></a>
+    
+    
+
+                            </div>
+                            <div id="WorkbookProperties.keywords" class="classattr">
+                                <div class="attr variable">
+            <span class="name">keywords</span>
+
+        
+    </div>
+    <a class="headerlink" href="#WorkbookProperties.keywords"></a>
     
     
 
@@ -3788,6 +3742,52 @@ Requires the <code>polars</code> extra to be installed.</p>
     <a class="headerlink" href="#WorkbookProperties.revision"></a>
     
     
+
+                            </div>
+                            <div id="WorkbookProperties.version" class="classattr">
+                                <div class="attr variable">
+            <span class="name">version</span>
+
+        
+    </div>
+    <a class="headerlink" href="#WorkbookProperties.version"></a>
+    
+    
+
+                            </div>
+                            <div id="WorkbookProperties.last_modified_by" class="classattr">
+                                <div class="attr variable">
+            <span class="name">last_modified_by</span>
+
+        
+    </div>
+    <a class="headerlink" href="#WorkbookProperties.last_modified_by"></a>
+    
+    
+
+                            </div>
+                            <div id="WorkbookProperties.subject" class="classattr">
+                                <div class="attr variable">
+            <span class="name">subject</span>
+
+        
+    </div>
+    <a class="headerlink" href="#WorkbookProperties.subject"></a>
+    
+    
+
+                            </div>
+                            <div id="WorkbookProperties.custom_properties" class="classattr">
+                                <div class="attr variable">
+            <span class="name">custom_properties</span>
+
+        
+    </div>
+    <a class="headerlink" href="#WorkbookProperties.custom_properties"></a>
+    
+            <div class="docstring"><p>Custom properties, with their values as the text stored in the file.</p>
+</div>
+
 
                             </div>
                 </section>
@@ -3829,6 +3829,17 @@ Requires the <code>polars</code> extra to be installed.</p>
 
 
                             </div>
+                            <div id="CellError.offset_position" class="classattr">
+                                <div class="attr variable">
+            <span class="name">offset_position</span>
+
+        
+    </div>
+    <a class="headerlink" href="#CellError.offset_position"></a>
+    
+    
+
+                            </div>
                             <div id="CellError.position" class="classattr">
                                 <div class="attr variable">
             <span class="name">position</span>
@@ -3840,17 +3851,6 @@ Requires the <code>polars</code> extra to be installed.</p>
             <div class="docstring"><p><code>(int, int)</code>. The original row and column of the error</p>
 </div>
 
-
-                            </div>
-                            <div id="CellError.offset_position" class="classattr">
-                                <div class="attr variable">
-            <span class="name">offset_position</span>
-
-        
-    </div>
-    <a class="headerlink" href="#CellError.offset_position"></a>
-    
-    
 
                             </div>
                 </section>
