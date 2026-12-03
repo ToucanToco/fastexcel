@@ -26,8 +26,8 @@ name = "fastexcel"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-arrow-array = { version = "^59", features = ["ffi"], optional = true }
-arrow-pyarrow = { version = "^59", optional = true }
+arrow-array = { version = "^60", features = ["ffi"], optional = true }
+arrow-pyarrow = { version = "^60", optional = true }
 arrow-schema = { version = "^59", optional = true }
 calamine = { version = "^0.38", features = ["chrono"] }
 chrono = { version = "^0.4.40", default-features = false }
