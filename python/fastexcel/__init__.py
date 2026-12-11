@@ -373,6 +373,49 @@ class ExcelReader:
           deduplicated names. Exception: for tables loaded with their own header (no `header_row`
           and no `column_names`), names in `use_columns` refer to the table's header names.
 
+        Reading two report blocks:
+
+        A formatted worksheet can contain separate tables next to each other, with
+        different numbers of rows. For example, the City of Akita's January 2026
+        population workbook has report blocks in A14:F72 and G14:L32. The original
+        workbook (`source.xlsx`) and source-cell reference CSVs are available in the
+        [Akita population workbook case study](https://spreadsheettoapp.ai/case-studies/akita-population-households).
+
+        The sheet's data range starts at A1. Use no header row, skip the first 13 rows,
+        select each column range separately, and set the respective row counts:
+
+        ```python
+        import fastexcel
+
+        reader = fastexcel.read_excel("source.xlsx")
+        left = reader.load_sheet(
+            0,
+            header_row=None,
+            skip_rows=13,
+            n_rows=59,
+            use_columns="A:F",
+            dtypes={i: "int" for i in range(2, 6)},
+        ).to_polars()
+        right = reader.load_sheet(
+            0,
+            header_row=None,
+            skip_rows=13,
+            n_rows=19,
+            use_columns="G:L",
+            dtypes={i: "int" for i in range(8, 12)},
+        ).to_polars()
+
+        assert left.shape == (59, 6)
+        assert right.shape == (19, 6)
+        assert left.row(0)[2:] == (138272, 291745, 137834, 153911)
+        assert right.row(0)[2:] == (32415, 72550, 34105, 38445)
+        ```
+
+        This example uses the `polars` extra. The integer dtype keys refer to the
+        worksheet data-range column indices (not positions in the returned subset).
+        The blocks still contain published subtotal rows; classify detail and summary
+        rows before aggregating. Selecting the ranges does not remove those subtotals.
+
         :param idx_or_name: The index (starting at 0) or the name of the sheet to load.
         :param header_row: The index of the row containing the column labels, default index is 0.
                            If `None`, the sheet does not have any column labels.
