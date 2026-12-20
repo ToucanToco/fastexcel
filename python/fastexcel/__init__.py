@@ -1,3 +1,36 @@
+"""Read Excel workbooks into Arrow-compatible tables.
+
+## How column types are inferred
+
+`ExcelReader.load_sheet` and `ExcelReader.load_table` inspect up to 1,000 data
+rows per column by default, after headers and skipped rows. Set
+`schema_sample_rows=None` to inspect all the rows being loaded. Empty cells and
+recognized null markers do not affect the inferred type. A sample containing
+only nulls falls back to `string`, while a column with no data rows has type
+`null`.
+
+With the default `dtype_coercion="coerce"`, mixed boolean and integer cells
+become `int`. If the numeric mix also contains a float, it becomes `float`.
+Other mixtures of booleans, numbers, strings, dates, and datetimes become
+`string`. Unsupported mixtures, such as durations with numbers, raise
+`UnsupportedColumnTypeCombinationError`. Use `dtype_coercion="strict"` to
+reject mixed non-null types during inference.
+
+Use `dtypes="string"` to set every column's type, or pass a dictionary keyed
+by final column name or zero-based worksheet column index to set selected
+types. If both keys match, the index wins. Explicit types skip inference and
+`dtype_coercion` for those columns. The other columns still use the sample and
+coercion settings.
+
+```python
+from fastexcel import read_excel
+
+reader = read_excel("orders.xlsx")
+sheet = reader.load_sheet(0, dtypes={"Order ID": "string"}, schema_sample_rows=None)
+print([(column.name, column.dtype) for column in sheet.selected_columns])
+```
+"""
+
 from __future__ import annotations
 
 import typing
